@@ -1,0 +1,18 @@
+import { Navigate } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
+
+const ProtectedRoute = ({ children, adminOnly = false }) => {
+  const { userInfo } = useAuth();
+
+  if (!userInfo) {
+    return <Navigate to="/login" />;
+  }
+
+  if (adminOnly && userInfo.user.role !== "admin") {
+    return <Navigate to="/" />;
+  }
+
+  return children;
+};
+
+export default ProtectedRoute;

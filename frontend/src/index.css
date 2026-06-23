@@ -1,0 +1,15 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.hero-section {
+  min-height: 350px;
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1400")
+      center/cover no-repeat;
+}
+
+.product-image {
+  height: 220px;
+  object-fit: cover;
+}
